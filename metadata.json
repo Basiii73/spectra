@@ -1,0 +1,7 @@
+{
+  "name": "Spectra Creative Portfolio",
+  "description": "A modern portfolio website for Spectra Creative, a branding and design agency. It showcases their work, services, and packages with a sleek, animated interface featuring glass effects.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
